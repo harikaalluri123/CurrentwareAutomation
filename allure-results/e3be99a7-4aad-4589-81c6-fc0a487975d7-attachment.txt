@@ -1,0 +1,9 @@
+###globalBeforeEachFailed false
+2026-03-17 13:08:38.886	INFO	Currentware/utils/browser-utils.ts:127	BrowserUtils	Filling input field: locator('input[formcontrolname="fullName"]') with text: "a-Welex"
+2026-03-17 13:08:38.989	INFO	Currentware/utils/browser-utils.ts:134	BrowserUtils	Input field: locator('input[formcontrolname="fullName"]') filled with text: "a-Welex"
+2026-03-17 13:08:38.990	INFO	Currentware/utils/browser-utils.ts:127	BrowserUtils	Filling input field: locator('input[formcontrolname="email"]') with text: "user@@company.com"
+2026-03-17 13:08:39.049	INFO	Currentware/utils/browser-utils.ts:134	BrowserUtils	Input field: locator('input[formcontrolname="email"]') filled with text: "user@@company.com"
+2026-03-17 13:08:39.082	INFO	Currentware/utils/browser-utils.ts:127	BrowserUtils	Filling input field: locator('input[formcontrolname="phoneNumber"]') with text: "3181990976"
+2026-03-17 13:08:39.139	INFO	Currentware/utils/browser-utils.ts:134	BrowserUtils	Input field: locator('input[formcontrolname="phoneNumber"]') filled with text: "3181990976"
+2026-03-17 13:08:39.187	INFO	Currentware/utils/browser-utils.ts:298	BrowserUtils	Checking checkbox: locator('input#terms[formcontrolname="termsAccepted"]')
+2026-03-17 13:08:39.275	INFO	Currentware/utils/browser-utils.ts:322	BrowserUtils	Checkbox: locator('input#terms[formcontrolname="termsAccepted"]') is now checked.

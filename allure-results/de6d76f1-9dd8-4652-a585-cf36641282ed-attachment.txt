@@ -1,0 +1,9 @@
+###globalBeforeEachFailed false
+2026-03-17 13:10:37.325	INFO	Currentware/utils/browser-utils.ts:127	BrowserUtils	Filling input field: locator('input[formcontrolname="username"]') with text: "cwibm@ibm.com"
+2026-03-17 13:10:39.807	INFO	Currentware/utils/browser-utils.ts:134	BrowserUtils	Input field: locator('input[formcontrolname="username"]') filled with text: "cwibm@ibm.com"
+2026-03-17 13:10:39.808	INFO	Currentware/utils/browser-utils.ts:127	BrowserUtils	Filling input field: locator('input[formcontrolname="password"]') with text: "Welcome@1234"
+2026-03-17 13:10:39.839	INFO	Currentware/utils/browser-utils.ts:134	BrowserUtils	Input field: locator('input[formcontrolname="password"]') filled with text: "Welcome@1234"
+2026-03-17 13:10:39.841	INFO	Currentware/utils/browser-utils.ts:51	BrowserUtils	Clicking on element: locator('button.btn-login-primary[type="submit"]')
+2026-03-17 13:10:39.978	INFO	Currentware/utils/browser-utils.ts:60	BrowserUtils	Clicked on element: locator('button.btn-login-primary[type="submit"]')
+2026-03-17 13:10:39.979	INFO	Currentware/utils/browser-utils.ts:51	BrowserUtils	Clicking on element: locator('button.btn-login-primary[type="submit"]')
+2026-03-17 13:10:43.722	INFO	Currentware/utils/browser-utils.ts:60	BrowserUtils	Clicked on element: locator('button.btn-login-primary[type="submit"]')

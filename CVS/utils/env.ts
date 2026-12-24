@@ -1,0 +1,12 @@
+export const CVS_HOME_URL = "https://www.cvs.com/";
+export const CVS_SEARCH_URL_PATTERN = "https://www.cvs.com/search*";
+export const CVS_SHOP = "https://www.cvs.com/shop";
+export const CVS_LEARN_URL = "https://www.cvs.com/learn";
+export const CVS_LEARN_HEALTH_URL =
+  "https://www.cvs.com/learn/health?icid=learn-home-read-all-health";
+export const CVS_LEARN_COUGH_COLD_FLU_URL =
+  "https://www.cvs.com/learn/health/cough-cold-flu?icid=learn-health-view-cough-cold-flu";
+export const CVS_LEARN_WEIGHT_MGMT_URL =
+  "https://www.cvs.com/learn/health/weight-management?icid=learn-health-view-weight-mgmt";
+export const CVS_LEARN_CHILDRENS_HEALTH_URL =
+  "https://www.cvs.com/learn/health/childrens-health?icid=learn-health-view-childrens-health";

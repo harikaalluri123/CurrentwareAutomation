@@ -1,0 +1,17 @@
+###globalBeforeEachFailed false
+2026-03-17 13:08:58.801	INFO	Currentware/utils/browser-utils.ts:127	BrowserUtils	Filling input field: locator('input[formcontrolname="fullName"]') with text: "a-MA"
+2026-03-17 13:08:58.971	INFO	Currentware/utils/browser-utils.ts:134	BrowserUtils	Input field: locator('input[formcontrolname="fullName"]') filled with text: "a-MA"
+2026-03-17 13:08:58.972	INFO	Currentware/utils/browser-utils.ts:127	BrowserUtils	Filling input field: locator('input[formcontrolname="email"]') with text: "user@pushy-recovery.com"
+2026-03-17 13:08:59.028	INFO	Currentware/utils/browser-utils.ts:134	BrowserUtils	Input field: locator('input[formcontrolname="email"]') filled with text: "user@pushy-recovery.com"
+2026-03-17 13:08:59.031	INFO	Currentware/utils/browser-utils.ts:127	BrowserUtils	Filling input field: locator('input[formcontrolname="companyName"]') with text: "e2eJQU4iw0STU"
+2026-03-17 13:08:59.071	INFO	Currentware/utils/browser-utils.ts:134	BrowserUtils	Input field: locator('input[formcontrolname="companyName"]') filled with text: "e2eJQU4iw0STU"
+2026-03-17 13:08:59.073	INFO	Currentware/utils/browser-utils.ts:127	BrowserUtils	Filling input field: locator('input[formcontrolname="phoneNumber"]') with text: "2358833915"
+2026-03-17 13:08:59.160	INFO	Currentware/utils/browser-utils.ts:134	BrowserUtils	Input field: locator('input[formcontrolname="phoneNumber"]') filled with text: "2358833915"
+2026-03-17 13:08:59.162	INFO	Currentware/utils/browser-utils.ts:266	BrowserUtils	Opening custom dropdown and selecting option: "Canada"
+2026-03-17 13:08:59.164	INFO	Currentware/utils/browser-utils.ts:51	BrowserUtils	Clicking on element: locator('button.country-select-btn')
+2026-03-17 13:09:03.450	INFO	Currentware/utils/browser-utils.ts:60	BrowserUtils	Clicked on element: locator('button.country-select-btn')
+2026-03-17 13:09:03.452	INFO	Currentware/utils/browser-utils.ts:51	BrowserUtils	Clicking on element: locator('button.country-option').filter({ hasText: /Canada/i }).first()
+2026-03-17 13:09:05.334	INFO	Currentware/utils/browser-utils.ts:60	BrowserUtils	Clicked on element: locator('button.country-option').filter({ hasText: /Canada/i }).first()
+2026-03-17 13:09:05.335	INFO	Currentware/utils/browser-utils.ts:275	BrowserUtils	Selected option: "Canada"
+2026-03-17 13:09:05.350	INFO	Currentware/utils/browser-utils.ts:298	BrowserUtils	Checking checkbox: locator('input#terms[formcontrolname="termsAccepted"]')
+2026-03-17 13:09:05.384	INFO	Currentware/utils/browser-utils.ts:322	BrowserUtils	Checkbox: locator('input#terms[formcontrolname="termsAccepted"]') is now checked.
