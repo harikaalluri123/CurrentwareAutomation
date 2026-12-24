@@ -1,5 +1,14 @@
 import { Page } from "@playwright/test";
 
+export async function fitWindowOnScreen(page: Page) {
+  const session = await page.context().newCDPSession(page);
+  const { windowId } = await session.send("Browser.getWindowForTarget");
+  await session.send("Browser.setWindowBounds", {
+    windowId,
+    bounds: { left: 0, top: 0, windowState: "normal" },
+  });
+}
+
 export async function acceptCookiesIfShown(page: Page) {
   const cookieAccept = page.locator("#onetrust-accept-btn-handler");
 
