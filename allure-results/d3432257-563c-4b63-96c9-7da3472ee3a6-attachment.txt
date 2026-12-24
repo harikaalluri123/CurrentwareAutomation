@@ -1,0 +1,17 @@
+###globalBeforeEachFailed false
+2026-03-17 13:12:23.289	INFO	Currentware/utils/browser-utils.ts:127	BrowserUtils	Filling input field: locator('input[formcontrolname="username"]') with text: "cwibm@ibm.com"
+2026-03-17 13:12:23.397	INFO	Currentware/utils/browser-utils.ts:134	BrowserUtils	Input field: locator('input[formcontrolname="username"]') filled with text: "cwibm@ibm.com"
+2026-03-17 13:12:23.400	INFO	Currentware/utils/browser-utils.ts:127	BrowserUtils	Filling input field: locator('input[formcontrolname="password"]') with text: "On!1plpOF6jsSffJLLe"
+2026-03-17 13:12:23.429	INFO	Currentware/utils/browser-utils.ts:134	BrowserUtils	Input field: locator('input[formcontrolname="password"]') filled with text: "On!1plpOF6jsSffJLLe"
+2026-03-17 13:12:23.430	INFO	Currentware/utils/browser-utils.ts:51	BrowserUtils	Clicking on element: locator('button.btn-login-primary[type="submit"]')
+2026-03-17 13:12:23.589	INFO	Currentware/utils/browser-utils.ts:60	BrowserUtils	Clicked on element: locator('button.btn-login-primary[type="submit"]')
+2026-03-17 13:12:23.590	INFO	Currentware/utils/browser-utils.ts:51	BrowserUtils	Clicking on element: locator('button.btn-login-primary[type="submit"]')
+2026-03-17 13:12:26.360	INFO	Currentware/utils/browser-utils.ts:60	BrowserUtils	Clicked on element: locator('button.btn-login-primary[type="submit"]')
+2026-03-17 13:13:23.617	INFO	Currentware/utils/browser-utils.ts:127	BrowserUtils	Filling input field: locator('input[formcontrolname="username"]') with text: "cwibm@ibm.com"
+2026-03-17 13:13:23.646	INFO	Currentware/utils/browser-utils.ts:134	BrowserUtils	Input field: locator('input[formcontrolname="username"]') filled with text: "cwibm@ibm.com"
+2026-03-17 13:13:23.648	INFO	Currentware/utils/browser-utils.ts:127	BrowserUtils	Filling input field: locator('input[formcontrolname="password"]') with text: "Welcome@1234"
+2026-03-17 13:13:23.684	INFO	Currentware/utils/browser-utils.ts:134	BrowserUtils	Input field: locator('input[formcontrolname="password"]') filled with text: "Welcome@1234"
+2026-03-17 13:13:23.685	INFO	Currentware/utils/browser-utils.ts:51	BrowserUtils	Clicking on element: locator('button.btn-login-primary[type="submit"]')
+2026-03-17 13:13:23.813	INFO	Currentware/utils/browser-utils.ts:60	BrowserUtils	Clicked on element: locator('button.btn-login-primary[type="submit"]')
+2026-03-17 13:13:23.814	INFO	Currentware/utils/browser-utils.ts:51	BrowserUtils	Clicking on element: locator('button.btn-login-primary[type="submit"]')
+2026-03-17 13:13:25.926	INFO	Currentware/utils/browser-utils.ts:60	BrowserUtils	Clicked on element: locator('button.btn-login-primary[type="submit"]')

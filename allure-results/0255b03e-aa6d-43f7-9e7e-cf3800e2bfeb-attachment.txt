@@ -1,0 +1,3 @@
+###globalBeforeEachFailed false
+2026-03-17 13:08:18.873	INFO	Currentware/utils/browser-utils.ts:51	BrowserUtils	Clicking on element: locator('[data-testid="start-trial-button"]')
+2026-03-17 13:08:19.137	INFO	Currentware/utils/browser-utils.ts:60	BrowserUtils	Clicked on element: locator('[data-testid="start-trial-button"]')

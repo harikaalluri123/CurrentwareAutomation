@@ -1,0 +1,3 @@
+###globalBeforeEachFailed false
+2026-03-17 13:08:35.448	INFO	Currentware/utils/browser-utils.ts:127	BrowserUtils	Filling input field: locator('input[formcontrolname="email"]') with text: "user@"
+2026-03-17 13:08:35.636	INFO	Currentware/utils/browser-utils.ts:134	BrowserUtils	Input field: locator('input[formcontrolname="email"]') filled with text: "user@"

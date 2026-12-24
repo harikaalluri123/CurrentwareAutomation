@@ -1,0 +1,25 @@
+###globalBeforeEachFailed false
+2026-03-17 13:09:25.587	INFO	Currentware/utils/browser-utils.ts:266	BrowserUtils	Opening custom dropdown and selecting option: "United States"
+2026-03-17 13:09:25.588	INFO	Currentware/utils/browser-utils.ts:51	BrowserUtils	Clicking on element: locator('button.country-select-btn')
+2026-03-17 13:09:26.055	INFO	Currentware/utils/browser-utils.ts:60	BrowserUtils	Clicked on element: locator('button.country-select-btn')
+2026-03-17 13:09:26.057	INFO	Currentware/utils/browser-utils.ts:51	BrowserUtils	Clicking on element: locator('button.country-option').filter({ hasText: /United States/i }).first()
+2026-03-17 13:09:26.263	INFO	Currentware/utils/browser-utils.ts:60	BrowserUtils	Clicked on element: locator('button.country-option').filter({ hasText: /United States/i }).first()
+2026-03-17 13:09:26.265	INFO	Currentware/utils/browser-utils.ts:275	BrowserUtils	Selected option: "United States"
+2026-03-17 13:09:26.391	INFO	Currentware/utils/browser-utils.ts:266	BrowserUtils	Opening custom dropdown and selecting option: "United Kingdom"
+2026-03-17 13:09:26.396	INFO	Currentware/utils/browser-utils.ts:51	BrowserUtils	Clicking on element: locator('button.country-select-btn')
+2026-03-17 13:09:26.533	INFO	Currentware/utils/browser-utils.ts:60	BrowserUtils	Clicked on element: locator('button.country-select-btn')
+2026-03-17 13:09:26.534	INFO	Currentware/utils/browser-utils.ts:51	BrowserUtils	Clicking on element: locator('button.country-option').filter({ hasText: /United Kingdom/i }).first()
+2026-03-17 13:09:26.667	INFO	Currentware/utils/browser-utils.ts:60	BrowserUtils	Clicked on element: locator('button.country-option').filter({ hasText: /United Kingdom/i }).first()
+2026-03-17 13:09:26.669	INFO	Currentware/utils/browser-utils.ts:275	BrowserUtils	Selected option: "United Kingdom"
+2026-03-17 13:09:26.689	INFO	Currentware/utils/browser-utils.ts:266	BrowserUtils	Opening custom dropdown and selecting option: "India"
+2026-03-17 13:09:26.690	INFO	Currentware/utils/browser-utils.ts:51	BrowserUtils	Clicking on element: locator('button.country-select-btn')
+2026-03-17 13:09:26.789	INFO	Currentware/utils/browser-utils.ts:60	BrowserUtils	Clicked on element: locator('button.country-select-btn')
+2026-03-17 13:09:26.789	INFO	Currentware/utils/browser-utils.ts:51	BrowserUtils	Clicking on element: locator('button.country-option').filter({ hasText: /India/i }).first()
+2026-03-17 13:09:26.885	INFO	Currentware/utils/browser-utils.ts:60	BrowserUtils	Clicked on element: locator('button.country-option').filter({ hasText: /India/i }).first()
+2026-03-17 13:09:26.886	INFO	Currentware/utils/browser-utils.ts:275	BrowserUtils	Selected option: "India"
+2026-03-17 13:09:26.900	INFO	Currentware/utils/browser-utils.ts:266	BrowserUtils	Opening custom dropdown and selecting option: "China"
+2026-03-17 13:09:26.901	INFO	Currentware/utils/browser-utils.ts:51	BrowserUtils	Clicking on element: locator('button.country-select-btn')
+2026-03-17 13:09:27.008	INFO	Currentware/utils/browser-utils.ts:60	BrowserUtils	Clicked on element: locator('button.country-select-btn')
+2026-03-17 13:09:27.009	INFO	Currentware/utils/browser-utils.ts:51	BrowserUtils	Clicking on element: locator('button.country-option').filter({ hasText: /China/i }).first()
+2026-03-17 13:09:27.120	INFO	Currentware/utils/browser-utils.ts:60	BrowserUtils	Clicked on element: locator('button.country-option').filter({ hasText: /China/i }).first()
+2026-03-17 13:09:27.122	INFO	Currentware/utils/browser-utils.ts:275	BrowserUtils	Selected option: "China"

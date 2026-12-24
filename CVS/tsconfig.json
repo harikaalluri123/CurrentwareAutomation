@@ -1,0 +1,28 @@
+{
+    "compilerOptions": {
+      "target": "ESNext",
+      "module": "CommonJS",
+      "strict": true,
+      "esModuleInterop": true,
+      "moduleResolution": "bundler",
+      "outDir": "dist",
+      "rootDir": ".",
+      "skipLibCheck": true,
+      "resolveJsonModule": true,
+      "types": ["node", "@playwright/test"],
+      "allowJs": true,
+      "sourceMap": true,
+      "noImplicitAny": true,
+      "paths": {
+        "@pages/*": ["./pages/*"],
+        "@utils/*": ["./utils/*"]
+      }
+    },
+    "include": [
+      "**/*.ts"
+    ],
+    "exclude": [
+      "node_modules",
+      "dist"
+    ]
+  }

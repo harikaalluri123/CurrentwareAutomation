@@ -1,0 +1,13 @@
+###globalBeforeEachFailed false
+2026-03-18 13:15:12.613	INFO	Currentware/utils/browser-utils.ts:127	BrowserUtils	Filling input field: locator('input[formcontrolname="username"]') with text: "cwibm@ibm.com"
+2026-03-18 13:15:13.574	INFO	Currentware/utils/browser-utils.ts:134	BrowserUtils	Input field: locator('input[formcontrolname="username"]') filled with text: "cwibm@ibm.com"
+2026-03-18 13:15:13.580	INFO	Currentware/utils/browser-utils.ts:127	BrowserUtils	Filling input field: locator('input[formcontrolname="password"]') with text: "Welcome@1234"
+2026-03-18 13:15:13.653	INFO	Currentware/utils/browser-utils.ts:134	BrowserUtils	Input field: locator('input[formcontrolname="password"]') filled with text: "Welcome@1234"
+2026-03-18 13:15:13.658	INFO	Currentware/utils/browser-utils.ts:51	BrowserUtils	Clicking on element: locator('button.btn-login-primary[type="submit"]')
+2026-03-18 13:15:14.131	INFO	Currentware/utils/browser-utils.ts:60	BrowserUtils	Clicked on element: locator('button.btn-login-primary[type="submit"]')
+2026-03-18 13:15:14.134	INFO	Currentware/utils/browser-utils.ts:51	BrowserUtils	Clicking on element: locator('button.btn-login-primary[type="submit"]')
+2026-03-18 13:15:17.473	INFO	Currentware/utils/browser-utils.ts:60	BrowserUtils	Clicked on element: locator('button.btn-login-primary[type="submit"]')
+2026-03-18 13:15:21.510	INFO	Currentware/utils/browser-utils.ts:51	BrowserUtils	Clicking on element: locator('.profile-info[role="button"]')
+2026-03-18 13:15:21.603	INFO	Currentware/utils/browser-utils.ts:60	BrowserUtils	Clicked on element: locator('.profile-info[role="button"]')
+2026-03-18 13:15:21.606	INFO	Currentware/utils/browser-utils.ts:51	BrowserUtils	Clicking on element: locator('.profile-dropdown-item').filter({ hasText: 'Sign Out' })
+2026-03-18 13:15:21.744	INFO	Currentware/utils/browser-utils.ts:60	BrowserUtils	Clicked on element: locator('.profile-dropdown-item').filter({ hasText: 'Sign Out' })
